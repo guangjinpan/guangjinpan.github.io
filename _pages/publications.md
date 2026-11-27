@@ -7,6 +7,7 @@ title: "Publications"
 
 [**Journal**]
 - <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Zhang2026UNILocPro">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Zhang2026UNILocPro">BibTeX</button>
+- <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Pan2026RALWLM">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Pan2026RALWLM">BibTeX</button> [[pdf]](https://arxiv.org/abs/2606.01899)
 - <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Ren2026GAPLWLM">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Ren2026GAPLWLM">BibTeX</button>
 - <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Xing2026SurveyFree">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Xing2026SurveyFree">BibTeX</button>
 - <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="pan2025large">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="pan2025large">BibTeX</button>
@@ -49,7 +50,6 @@ title: "Publications"
 
 [**Preprints**]
 - **G. Pan**, J. Guo, Z. Xing, H. Chen, C.-K. Wen, S. Jin, and H. Wymeersch, "Foundation Models for Wireless Localization: Pretraining, Adaptation, and Utilization," submitted to IEEE Wireless Communications, 2026. (Under review) [[pdf]](https://arxiv.org/abs/2608.30540)
-- **G. Pan**, H. Chen, H. V. Cheng, and H. Wymeersch, "RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models," submitted to IEEE Journal of Selected Topics in Signal Processing, 2026. (Under review) [[pdf]](https://arxiv.org/abs/2606.01899)
 - H. Huang, **G. Pan\***, K. Huang, S. Zhang\*, et al., "A Retrieval-Assisted Framework for Wireless Localization," submitted to IEEE Transactions on Mobile Computing, 2026. (Under review)
 - **G. Pan**, A. Özçelikkale, C. Häger, et al., "Semantic Communication for Rate-Limited Closed-Loop Distributed Communication-Sensing-Control Systems," submitted to IEEE Journal on Selected Areas in Communications, 2025. (Under review)
 <!-- - K. Huang, C. Shen, **G. Pan**, et al., "Physics-Guided Deep Learning for WiFi-Based 3D Human Pose Estimation: A Multipath-Aware Framework with Hierarchical Semantic Fusion," submitted to CVPR, 2026. (Under review) -->

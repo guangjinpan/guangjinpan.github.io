@@ -40,6 +40,8 @@ My research interests include,
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
+- *2026.11*: &nbsp; 🎉 My first-authored paper, [*"RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models"*](https://arxiv.org/abs/2606.01899) has been accepted by **IEEE Journal of Selected Topics in Signal Processing** (Authors: Guangjin Pan, Hui Chen, Hei Victor Cheng, and Henk Wymeersch).
+
 - *2026.11*: &nbsp; 📢 We are organizing the [**Workshop on Foundation Models, Generative AI, and Agentic Intelligence for AI-Native Radio Access Networks (AI-RAN)**](https://events.vtsociety.org/vtc2027-spring/current-workshops/w13/) at **IEEE VTC2027-Spring (Hamburg)**. We warmly welcome and invite your submissions — contributions on foundation models, generative AI, LLMs, and agentic AI for AI-native RAN are highly encouraged!
 
 - *2026.11*: &nbsp; 🎉 Our paper, [*"UNILocPro: Unified Localization Integrating Model-Based Geometry and Channel Charting"*](https://ieeexplore.ieee.org/document/11810766) has been accepted by **IEEE Transactions on Wireless Communications** (Authors: Yuhao Zhang, Guangjin Pan, Musa Furkan Keskin, Ossi Kaltiokallio, Mikko Valkama, and Henk Wymeersch).
