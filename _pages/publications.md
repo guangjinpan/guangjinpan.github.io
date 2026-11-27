@@ -49,7 +49,7 @@ title: "Publications"
 - **G. Pan**, Tao W, X. Jiang, and S. Zhang, "Deep Learning based OTDOA Positioning for NB-IoT Communication Systems," Mobimedia, 27-28 August 2020.
 
 [**Preprints**]
-- **G. Pan**, J. Guo, Z. Xing, H. Chen, C.-K. Wen, S. Jin, and H. Wymeersch, "Foundation Models for Wireless Localization: Pretraining, Adaptation, and Utilization," submitted to IEEE Wireless Communications, 2026. (Under review) [[pdf]](https://arxiv.org/abs/2608.30540)
+- <span class="bibtex-citation" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Pan2026FMsurvey">Loading...</span> <button class="bibtex-copy" type="button" data-bib-src="{{ '/assets/bib/publications.bib' | relative_url }}" data-bib-key="Pan2026FMsurvey">BibTeX</button> [[pdf]](https://arxiv.org/abs/2608.30540)
 - H. Huang, **G. Pan\***, K. Huang, S. Zhang\*, et al., "A Retrieval-Assisted Framework for Wireless Localization," submitted to IEEE Transactions on Mobile Computing, 2026. (Under review)
 - **G. Pan**, A. Özçelikkale, C. Häger, et al., "Semantic Communication for Rate-Limited Closed-Loop Distributed Communication-Sensing-Control Systems," submitted to IEEE Journal on Selected Areas in Communications, 2025. (Under review)
 <!-- - K. Huang, C. Shen, **G. Pan**, et al., "Physics-Guided Deep Learning for WiFi-Based 3D Human Pose Estimation: A Multipath-Aware Framework with Hierarchical Semantic Fusion," submitted to CVPR, 2026. (Under review) -->
