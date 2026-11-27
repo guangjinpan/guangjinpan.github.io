@@ -40,6 +40,10 @@ My research interests include,
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
+- *2026.11*: &nbsp; 📢 We are organizing the [**Workshop on Foundation Models, Generative AI, and Agentic Intelligence for AI-Native Radio Access Networks (AI-RAN)**](https://events.vtsociety.org/vtc2027-spring/current-workshops/w13/) at **IEEE VTC2027-Spring (Hamburg)**. We warmly welcome and invite your submissions — contributions on foundation models, generative AI, LLMs, and agentic AI for AI-native RAN are highly encouraged!
+
+- *2026.11*: &nbsp; 🎉 Our paper, [*"UNILocPro: Unified Localization Integrating Model-Based Geometry and Channel Charting"*](https://ieeexplore.ieee.org/document/11810766) has been accepted by **IEEE Transactions on Wireless Communications** (Authors: Yuhao Zhang, Guangjin Pan, Musa Furkan Keskin, Ossi Kaltiokallio, Mikko Valkama, and Henk Wymeersch).
+
 - *2026.10*: &nbsp; 🎉 Our paper, [*"Survey-Free Radio Map Construction via HMM-Based Coarse-to-Fine Inference"*](https://ieeexplore.ieee.org/abstract/document/11753470) has been accepted by **IEEE Transactions on Network Science and Engineering** (Authors: Zheng Xing, Weibing Zhao, Guangjin Pan, Guanghui Zhang, Xuhui Zhang, and Jinke Ren).
 
 - *2026.10*: &nbsp; 🎉 Our paper, [*"GAP-LWLM: Geometry-Aware Prompt Tuning for Cross-Scene Localization with a Wireless Foundation Model"*](https://ieeexplore.ieee.org/abstract/document/11753938) has been accepted by **IEEE Wireless Communications Letters** (Authors: Zichen Ren, Guangjin Pan, Kaixuan Huang, Xiaojing Chen, Shunqing Zhang, Zheng Xing, and Henk Wymeersch).
