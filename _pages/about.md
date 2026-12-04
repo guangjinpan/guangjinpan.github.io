@@ -40,7 +40,7 @@ My research interests include,
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
-- *2026.11*: &nbsp; 🎉 My first-authored paper, [*"RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models"*](https://arxiv.org/abs/2606.01899) has been accepted by **IEEE Journal of Selected Topics in Signal Processing** (Authors: Guangjin Pan, Hui Chen, Hei Victor Cheng, and Henk Wymeersch).
+- *2026.12*: &nbsp; 🎉 My first-authored paper, [*"RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models"*](https://ieeexplore.ieee.org/document/11827484) has been accepted by **IEEE Journal of Selected Topics in Signal Processing** (Authors: Guangjin Pan, Hui Chen, Hei Victor Cheng, and Henk Wymeersch).
 
 - *2026.11*: &nbsp; 📢 We are organizing the [**Workshop on Foundation Models, Generative AI, and Agentic Intelligence for AI-Native Radio Access Networks (AI-RAN)**](https://events.vtsociety.org/vtc2027-spring/current-workshops/w13/) at **IEEE VTC2027-Spring (Hamburg)**. We warmly welcome and invite your submissions — contributions on foundation models, generative AI, LLMs, and agentic AI for AI-native RAN are highly encouraged!
 
@@ -48,9 +48,9 @@ My research interests include,
 
 - *2026.10*: &nbsp; 🎉 Our paper, [*"Survey-Free Radio Map Construction via HMM-Based Coarse-to-Fine Inference"*](https://ieeexplore.ieee.org/abstract/document/11753470) has been accepted by **IEEE Transactions on Network Science and Engineering** (Authors: Zheng Xing, Weibing Zhao, Guangjin Pan, Guanghui Zhang, Xuhui Zhang, and Jinke Ren).
 
-- *2026.10*: &nbsp; 🎉 Our paper, [*"GAP-LWLM: Geometry-Aware Prompt Tuning for Cross-Scene Localization with a Wireless Foundation Model"*](https://ieeexplore.ieee.org/abstract/document/11753938) has been accepted by **IEEE Wireless Communications Letters** (Authors: Zichen Ren, Guangjin Pan, Kaixuan Huang, Xiaojing Chen, Shunqing Zhang, Zheng Xing, and Henk Wymeersch).
+- *2026.10*: &nbsp; 🎉 Our paper, [*"GAP-LWLM: Geometry-Aware Prompt Tuning for Cross-Scene Localization with a Wireless Foundation Model"*](https://ieeexplore.ieee.org/abstract/document/11753938) has been accepted by **IEEE Wireless Communications Letters** (Authors: Zichen Ren, Guangjin Pan, Kaixuan Huang, Xiaojing Chen, Shunqing Zhang, Zheng Xing, and Henk Wymeersch). It was listed among the [**IEEE Popular Papers**](https://ieeexplore.ieee.org/xpl/topAccessedArticles.jsp?punumber=5962382) of IEEE Wireless Communications Letters in Nov. 2026.
 
-- *2026.08*: &nbsp; 🎉 My first-authored paper, [*"Large Wireless Localization Model (LWLM): A Foundation Model for Positioning in 6G Networks"*](https://ieeexplore.ieee.org/document/11644094) has been accepted by **IEEE Transactions on Wireless Communications** (Authors: Guangjin Pan, Kaixuan Huang, Hui Chen, Shunqing Zhang, Christian Häger, and Henk Wymeersch). It was listed among the [**IEEE Popular Papers**](https://ieeexplore.ieee.org/xpl/topAccessedArticles.jsp?punumber=7693&topArticlesDate=August%202026) of IEEE Transactions on Wireless Communications (ranked #1) in Aug. 2026.
+- *2026.08*: &nbsp; 🎉 My first-authored paper, [*"Large Wireless Localization Model (LWLM): A Foundation Model for Positioning in 6G Networks"*](https://ieeexplore.ieee.org/document/11644094) has been accepted by **IEEE Transactions on Wireless Communications** (Authors: Guangjin Pan, Kaixuan Huang, Hui Chen, Shunqing Zhang, Christian Häger, and Henk Wymeersch). It was listed among the [**IEEE Popular Papers**](https://ieeexplore.ieee.org/xpl/topAccessedArticles.jsp?punumber=7693&topArticlesDate=August%202026) of IEEE Transactions on Wireless Communications (ranked #1) in Aug. 2026, and has remained on the IEEE Popular Papers list ever since.
 
 - *2026.05*: &nbsp; 🎉 Our paper,  [*"Few-Shot Cross-Domain Indoor Localization via Multi-Modal Feature Refinement"*](https://ieeexplore.ieee.org/abstract/document/11534794) has been accepted by **IEEE Internet of Things Journal** (Authors: Kaixuan Huang, Junyi Zhou, J. Andrew Zhang, Guangjin Pan and Shunqing Zhang). 
 
